@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="header-container">
+                <div class="logo">
+                    <span>🍽️</span>
+                    <span><b>FoodHub</b></span>
+                </div>
+
+                <nav class="desktop-nav">
+                    <button class="nav-btn active" data-page="home">🏠 Home</button>
+                    <button class="nav-btn" data-page="menu">📋 Menu</button>
+                    <button class="nav-btn" data-page="about">📍 Tentang</button>
+                </nav>
+
+
+            <nav class="mobile-nav" id="mobileNav">
+                <button class="nav-btn active" data-page="home">🏠 Home</button>
+                <button class="nav-btn" data-page="menu">📋 Menu</button>
+                <button class="nav-btn" data-page="about">📍 Tentang</button>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <main>
+            <!-- HOME PAGE -->
+            <div id="home" class="page active">
+                <section class="hero">
+                    <h1>Selamat Datang di FoodHub</h1>
+                    <p>Nikmati kelezatan makanan terbaik dengan bahan pilihan premium</p>
+                    <button class="hero-btn" onclick="changePage('menu')">Lihat Menu Sekarang</button>
+                </section>
+
+                <section class="featured">
+                    <h2>Makanan Pilihan</h2>
+                    <div class="featured-grid">
+                        <div class="featured-card">
+                            <div class="emojiburger">🍔</div>
+                            <h3>Burger Lezat</h3>
+                            <p>Burger premium dengan daging terbaik</p>
+                        </div>
+                        <div class="featured-card">
+                            <div class="emojiminuman">🥤</div>
+                            <h3>Minuman Segar</h3>
+                            <p>Berbagai pilihan minuman yang menyegarkan</p>
+                        </div>
+                        <div class="featured-card">
+                            <div class="emojidessert">🍹</div>
+                            <h3>Dessert Manis</h3>
+                            <p>Kue dan dessert yang menggugah selera</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- MENU PAGE -->
+            <div id="menu" class="page">
+                <div id="menuContainer"></div>
+            </div>
+
+            <!-- ABOUT PAGE -->
+            <div id="about" class="page">
+                <div class="about-content">
+                    <h1>Tentang FoodHub</h1>
+
+                    <section class="about-section">
+                        <h2>Tentang Kami</h2>
+                        <p>FoodHub adalah restoran modern yang didedikasikan untuk memberikan 
+                            pengalaman kuliner terbaik. Kami menggunakan bahan-bahan pilihan 
+                            premium dan resep rahasia untuk menghadirkan cita rasa yang tak terlupakan.</p>
+                        <p>Sejak didirikan, FoodHub telah melayani ribuan pelanggan setia dengan 
+                            komitmen untuk selalu memberikan kualitas terbaik dan layanan yang memuaskan.</p>
+                    </section>
+
+                    <section class="about-section">
+                        <h2>Hubungi Kami</h2>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-info">
+                                <h3>Alamat</h3>
+                                <p>Jl. Fatmawati No. 123, Jakarta Selatan</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-info">
+                                <h3>Telepon</h3>
+                                <p>085603355244</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-info">
+                                <h3>Email</h3>
+                                <p>info@foodhub.com</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="about-section">
+                        <h2>Jam Operasional</h2>
+                        <div class="hours-list">
+                            <p><strong>Senin - Jumat:</strong> 10:00 - 22:00</p>
+                            <p><strong>Sabtu:</strong> 10:00 - 23:00</p>
+                            <p><strong>Minggu:</strong> 12:00 - 22:00</p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-container">
+                <div class="footer-grid">
+                    <div class="footer-section">
+                        <h3>FoodHub</h3>
+                        <p>Restoran modern dengan menu pilihan terbaik untuk kepuasan Anda.</p>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Link Penting</h3>
+                        <ul class="footer-links">
+                            <li><button onclick="changePage('home')">Home</button></li>
+                            <li><button onclick="changePage('menu')">Menu</button></li>
+                            <li><button onclick="changePage('about')">Tentang</button></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Ikuti Kami</h3>
+                        <p> <a href="https://www.instagram.com/">instagram</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
